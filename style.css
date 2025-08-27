@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #1c1c1c; /* dark gray */
+  color: #e0e0e0;
+}
+
+/* Header */
+header {
+  background: #262626;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: #bbb;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+/* Hero */
+#hero {
+  text-align: center;
+  padding: 2rem;
+}
+
+.portrait {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: auto;
+  margin-bottom: 1rem;
+}
+
+/* Sections */
+section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+  background: #2b2b2b;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.7);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #4db8ff; /* accent color */
+}
+
+/* Lists */
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #262626;
+  color: #aaa;
+}
